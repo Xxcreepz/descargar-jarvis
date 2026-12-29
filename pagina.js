@@ -1,6 +1,6 @@
 // Dónde está cada archivo. Vacío = todavía no está listo: el botón lo dice y no lleva a ningún sitio.
 const BASE = 'https://github.com/Xxcreepz/descargar-jarvis/releases/latest/download/';
-const ARCHIVOS = { mac: BASE + 'Jarvis-mac.dmg', windows: '', deb: BASE + 'Jarvis-linux-pc.deb', debarm: '' };
+const ARCHIVOS = { mac: BASE + 'Jarvis-mac.dmg', windows: BASE + 'Jarvis-windows.exe', deb: BASE + 'Jarvis-linux-pc.deb', debarm: BASE + 'Jarvis-linux-arm.deb' };
 // Lo que hay que hacer al abrirlo la primera vez, que el navegador no puede hacer por nadie.
 const PASOS = {
   mac: 'En Mac: abre el archivo, arrastra Jarvis a Aplicaciones y ábrelo una vez. Luego ve a Ajustes del Sistema, Privacidad y seguridad, y pulsa «Abrir de todas formas».',
