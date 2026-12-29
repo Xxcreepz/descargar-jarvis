@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jarvis — tu asistente personal</title>
+<meta name="description" content="Jarvis es un asistente personal gratis para Mac, Windows y Linux. Conversa, lee tus archivos y maneja tu computador.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="icono.png">
+<link rel="preload" href="inter-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#descargas">Ir a las descargas</a>
+<header class="tope ancho">
+  <a class="marca" href="#inicio"><img src="icono.png" alt="" width="38" height="38"><span>JARVIS</span><em class="beta">Beta</em></a>
+  <nav aria-label="Secciones"><a href="#dia">Qué hace</a><a href="#equipo">Equipo de IA</a><a href="#privado">Privacidad</a><a href="#empezar">Empezar</a><a href="#dudas">Dudas</a></nav>
+  <button class="luna" id="luna" type="button" aria-label="Cambiar entre modo noche y modo claro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg></button>
+</header>
+
+<main>
+<section class="inicio ancho" id="inicio">
+  <div class="dicho">
+    <h1>Pídeselo a&nbsp;Jarvis.</h1>
+    <p class="lema">Un asistente que vive en tu computador: conversa contigo, lee tus archivos y hace cosas por ti. Gratis.</p>
+    <div class="bajar">
+      <a class="oro" id="principal" href="#descargas"><span id="principal-t">Descargar Jarvis</span></a>
+      <a class="otros" href="#descargas" id="nota">Mac, Windows y Linux</a>
+    </div>
+  </div>
+  <div class="vivo">
+    <canvas id="esfera" aria-hidden="true"></canvas>
+    <p class="estado" id="estado" aria-hidden="true">EN ESPERA</p>
+  </div>
+  <div class="prueba">
+    <div class="hablado" aria-live="polite"><p class="yo" id="yo"></p><p class="el" id="el">¿En qué te ayudo?</p></div>
+    <div class="fichas" role="group" aria-label="Prueba con un ejemplo">
+      <button type="button" data-e="0">¿Cómo está el clima en Bogotá?</button>
+      <button type="button" data-e="1">Abre la calculadora</button>
+      <button type="button" data-e="2">Resume este contrato</button>
+      <button type="button" data-e="3">Cada día a las 8, las noticias</button>
+    </div>
+  </div>
+</section>
+
+<section class="ventana ancho">
+  <img class="de-noche" src="charla-noche.jpg" width="1760" height="1024" alt="Jarvis en modo noche, planeando tres días en Cartagena">
+  <img class="de-dia" src="charla-claro.jpg" width="1760" height="1024" alt="Jarvis en modo claro, planeando tres días en Cartagena">
+</section>
+
+<section class="dia ancho" id="dia">
+  <h2>Un día con Jarvis</h2>
+  <ol>
+    <li>
+      <time>08:00</time>
+      <div class="cuenta"><h3>«Buenos días, Jarvis»</h3><p>Te da el clima, las noticias de tus temas y, en Mac, lo que tienes en el calendario. También puedes dejarle tareas que se repiten solas.</p></div>
+      <div class="pieza agente"><b>Resumen de noticias</b><small>Cada día a las 08:00</small><span class="activo">Activo</span></div>
+    </li>
+    <li>
+      <time>10:30</time>
+      <div class="cuenta"><h3>Te llega un contrato de doce páginas</h3><p>Lo adjuntas y preguntas. Lee PDF, Word, Excel, presentaciones y fotos. O eliges una carpeta y le preguntas a todos tus documentos.</p></div>
+      <div class="pieza archivos"><span><i>PDF</i>contrato.pdf</span><span><i>XLS</i>gastos.xlsx</span><span><i>DOC</i>carta.docx</span></div>
+    </li>
+    <li>
+      <time>12:00</time>
+      <div class="cuenta"><h3>Una reunión larga</h3><p>Le pasas la grabación y te devuelve lo importante, sin que tengas que oírla otra vez.</p></div>
+      <div class="pieza archivos"><span><i>MP3</i>reunión.mp3</span></div>
+    </li>
+    <li>
+      <time>13:15</time>
+      <div class="cuenta"><h3>Escribes con prisa</h3><p>Subraya las faltas mientras tecleas y te propone la palabra correcta con un clic. Y trabaja con el texto que selecciones en otro programa: lo corrige, lo traduce o lo resume.</p></div>
+      <div class="pieza escrito"><p>Hola, <u>nesesito</u> los papeles antes de que <u>enpiecen</u> las clases.</p><span class="sugiere">necesito</span></div>
+    </li>
+    <li>
+      <time>15:20</time>
+      <div class="cuenta"><h3>«Mira mi pantalla»</h3><p>¿Un error que no entiendes? Se lo enseñas y te explica qué es y cómo salir de ahí.</p></div>
+      <div class="pieza"><b>Mira mi pantalla, ¿qué significa este error?</b><small>Solo mira cuando se lo pides</small></div>
+    </li>
+    <li>
+      <time>17:40</time>
+      <div class="cuenta"><h3>Que lo haga él</h3><p>Abre aplicaciones, busca archivos, sube el volumen, crea notas, recordatorios e imágenes.</p></div>
+      <div class="pieza permiso"><b>Leer este archivo y enviárselo a la IA</b><small>Documentos/lista.txt</small><div><span class="si">Permitir una vez</span><span>No</span></div></div>
+    </li>
+    <li>
+      <time>21:00</time>
+      <div class="cuenta"><h3>Sin tocar el teclado</h3><p>Dos palmadas y su nombre. Te escucha, piensa y te contesta con una voz que se crea en tu propio equipo.</p></div>
+      <div class="pieza onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </li>
+  </ol>
+</section>
+
+<section class="equipo ancho" id="equipo">
+  <div class="cabeza"><h2>Un equipo de IA, no una sola</h2><p class="entrada">Cada mensaje va a la que mejor hace ese trabajo. Si una se queda sin cupo, sigue otra. Debajo de cada respuesta ves quién contestó.</p></div>
+  <dl>
+    <div><dt>Conversar</dt><dd>la más rápida</dd></div>
+    <div><dt>Pensar y programar</dt><dd>con esfuerzo alto, varias a la vez, y se junta lo mejor</dd></div>
+    <div><dt>Escribir y traducir</dt><dd>la que mejor redacta</dd></div>
+    <div><dt>Averiguar qué pasó</dt><dd>busca en internet antes de contestar y te enseña las fuentes</dd></div>
+    <div><dt>Leer cosas largas</dt><dd>la que admite más texto de una vez</dd></div>
+  </dl>
+  <p class="orden">¿Prefieres mandar tú? Escríbele <q>para programar usa Groq</q> y así se queda.</p>
+</section>
+
+<section class="mandos ancho">
+  <div><h2>Tú decides hasta dónde llega</h2><p class="entrada">Cada chat tiene su propio permiso: solo conversar, preguntar siempre, normal o sin preguntar. Aun sin preguntar, pide permiso si en esa respuesta leyó algo de internet o de un archivo.</p></div>
+  <div class="foto"><img class="de-noche" src="permisos-noche.jpg" width="1760" height="1024" loading="lazy" alt="El menú de permisos de un chat"><img class="de-dia" src="permisos-claro.jpg" width="1760" height="1024" loading="lazy" alt="El menú de permisos de un chat"></div>
+</section>
+
+<section class="privado" id="privado">
+  <div class="ancho">
+    <h2>Lo tuyo se queda en tu casa</h2>
+    <p class="entrada">Jarvis no tiene servidores propios. Esto es lo que se guarda en tu equipo y esto es lo que sale.</p>
+    <div class="cuentas">
+      <div><h3>Se queda en tu computador</h3><ul><li>Tu cuenta y tu contraseña</li><li>Tus chats, proyectos y archivos</li><li>Lo que recuerda de ti</li><li>Las claves de tus inteligencias artificiales</li><li>La voz con la que te habla</li></ul></div>
+      <div class="sale"><h3>Sale a internet, solo para contestarte</h3><ul><li>Lo que preguntas y lo que adjuntas, hacia la IA que uses</li><li>Las búsquedas y las páginas que consulta</li><li>Tu voz, para convertirla en texto (puedes hacerlo en tu equipo)</li><li>Lo que escribes, para revisar la gramática (se puede apagar)</li></ul></div>
+    </div>
+    <p class="remate">Con una IA instalada en tu equipo, la conversación tampoco sale.</p>
+  </div>
+</section>
+
+<section class="empezar ancho" id="empezar">
+  <div class="pasos">
+    <h2>Listo en tres pasos</h2>
+    <ol>
+      <li><h3>Descárgalo</h3><p>Elige tu sistema y ábrelo. No pide permisos de administrador en Windows.</p></li>
+      <li><h3>Crea tu cuenta</h3><p>Nombre, correo y contraseña. Se guarda en tu equipo; nadie más la recibe.</p></li>
+      <li><h3>Conecta una IA gratis</h3><p>Jarvis te lleva a la página de Groq, Gemini u otra. Copias tu clave gratuita, la pegas y ya puedes hablarle.</p></li>
+    </ol>
+  </div>
+  <div class="foto"><img class="de-noche" src="cuenta-noche.jpg" width="1760" height="1024" loading="lazy" alt="La pantalla para crear tu cuenta"><img class="de-dia" src="cuenta-claro.jpg" width="1760" height="1024" loading="lazy" alt="La pantalla para crear tu cuenta"></div>
+</section>
+
+<section class="descargas ancho" id="descargas">
+  <h2>Descarga Jarvis</h2>
+  <p class="entrada">Un solo archivo por sistema. Es una versión beta: la seguimos mejorando y puede tener fallos.</p>
+  <div class="sistemas">
+    <article data-s="mac"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="9" width="32" height="22" rx="3"/><path d="M4 37h40"/></svg><h3>Mac</h3><p>Chip de Apple (M1 o posterior)<br>macOS 13 o más nuevo · 135 MB</p><a data-d="mac">Descargar para Mac</a></article>
+    <article data-s="windows"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="25" rx="2"/><path d="M6 14h36M24 33v7M16 40h16"/></svg><h3>Windows</h3><p>Windows 10 u 11<br>64 bits · 130 MB</p><a data-d="windows">Descargar para Windows</a></article>
+    <article data-s="linux"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="m13 18 6 5-6 5M23 29h9"/></svg><h3>Linux</h3><p>Ubuntu 22.04, Debian 12<br>o parecidos · 145 MB</p><a data-d="deb">Descargar para Linux</a><div class="mas"><a data-d="debarm">¿Procesador ARM? Este es el tuyo</a></div></article>
+  </div>
+</section>
+
+<section class="dudas ancho" id="dudas">
+  <h2>Dudas</h2>
+  <div>
+    <details open><summary>¿De verdad es gratis?</summary><p>Sí. Para pensar usa inteligencias artificiales que tienen plan gratuito. Cada una da un cupo diario; si una se agota, Jarvis pasa a otra que hayas conectado.</p></details>
+    <details><summary>¿Y si olvido mi contraseña?</summary><p>Al crear la cuenta, Jarvis te da un código de recuperación. Guárdalo: es la única forma de volver a entrar, porque nadie más tiene tus datos. La contraseña protege la entrada a Jarvis, no cifra los archivos de tu disco.</p></details>
+    <details id="avisos"><summary>Mi computador dice que no conoce la aplicación</summary><p>Jarvis no lleva la firma de pago de Apple ni de Microsoft, y por eso avisan. En Mac, ábrelo una vez y luego ve a Ajustes del Sistema, Privacidad y seguridad, «Abrir de todas formas». En Windows, pulsa «Más información» y «Ejecutar de todas formas». Hazlo solo si lo descargaste de esta página.</p></details>
+    <details><summary>¿Qué significa que sea una beta?</summary><p>Que ya se puede usar, pero sigue en obras. En Windows y Linux se ha probado menos que en Mac. Guarda copia de lo que te importe y vuelve por aquí para bajar la versión nueva.</p></details>
+    <details><summary>¿Funciona sin internet?</summary><p>Sí, si instalas una IA local con Ollama. La hora, las cuentas, los temporizadores y abrir aplicaciones no necesitan ni eso.</p></details>
+    <details><summary>¿Puede equivocarse?</summary><p>Sí, como cualquier inteligencia artificial. Cuando busca en internet te enseña sus fuentes para que lo compruebes.</p></details>
+  </div>
+</section>
+</main>
+
+<dialog id="aviso" aria-labelledby="aviso-t">
+  <em class="beta">Beta</em>
+  <h2 id="aviso-t">Estás descargando una versión beta</h2>
+  <p>Jarvis todavía se está mejorando: puede fallar o cambiar. Como no lleva la firma de pago de Apple ni de Microsoft, tu computador avisará al abrirlo.</p>
+  <p id="aviso-pasos"></p>
+  <p class="chico">Al descargarlo aceptas las <a href="condiciones.html">condiciones de uso</a>.</p>
+  <div class="aviso-b"><a class="oro" id="aviso-si">Descargar la beta</a><button type="button" id="aviso-no">Ahora no</button></div>
+</dialog>
+
+<footer>
+<div class="ancho"><p class="grande" aria-hidden="true">JARVIS</p><p>Versión 11.0 beta. Esta página no usa cookies ni te rastrea. <a href="condiciones.html">Condiciones de uso</a></p><p>© 2026 Xxcreepz. Proyecto independiente, sin relación con Marvel ni Disney.</p></div></footer>
+<script src="esfera.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
