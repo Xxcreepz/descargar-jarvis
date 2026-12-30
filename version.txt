@@ -1,12 +1,10 @@
-numero 7
-nombre 11.0 beta 7
-etiqueta v11.0-beta7
-archivo mac e645160e1fd166d883a2cc9bb6ecd47ff9483d2684db326abadcc4e7ae0242e5 141055463 Jarvis-mac.dmg
-archivo windows 27aec7c89d47bd84ccec241e35a5f4763d9574d842b3ecf8b9a2c33ff9eb5423 133289749 Jarvis-windows.exe
-archivo linux-pc f9f645c36b68a17b011eef09f1394170b12fbeabf7f233e28ec11c7668ef5358 139021476 Jarvis-linux-pc.deb
-archivo linux-arm 5d70b8a302061de10f7916a866beaa29e0c6bc605b2e9c306a9bcc2c34620dc8 140791282 Jarvis-linux-arm.deb
-nota Contesta más rápido lo sencillo y te rinde más el cupo gratis.
-nota Busca siempre los datos que las IA recuerdan mal: títulos, resultados y cifras oficiales.
-nota Ya no deja respuestas a medias, y te dice cuándo vuelve el cupo si se acaba.
-nota Arreglado: preguntar la hora de otra ciudad daba la tuya.
-firma aba1839ebb3d7143ca0a32f66f288cd8eea710dfb5d74f02ce5bd3cbb0fb3f3f118899e04b8cd4c9c49738f535182c0dc5ebe758420e047cadafeaae132f6a03
+numero 8
+nombre 11.0 beta 8
+etiqueta v11.0-beta8
+archivo mac 81babf8410c2a204d7f6d81f011d45362702941e491ca2dcda46230c7e70ed42 141075686 Jarvis-mac.dmg
+archivo windows 0eb41551c212c1c3d77d73e0743195d1fc5611e487f3411d240820d232f5787e 133279418 Jarvis-windows.exe
+archivo linux-pc b4a8bc0a682c50064381de24836df74f682cd53cff2d6c9e64ee95a97286290b 139060510 Jarvis-linux-pc.deb
+archivo linux-arm 0b707033043d2069440f883c18ffb48271543f60ba07032a27a7c713c4fd585c 140794314 Jarvis-linux-arm.deb
+nota Si preguntas qué le pareció algo que pasó, busca lo último antes de opinar y te dice de cuándo es.
+nota Entiende más formas de preguntar por las noticias, aunque oiga mal su nombre.
+firma 1530eb779259c2c113215228ae3e35dd243341a6e6a2f71cda9addc3b11947d3a1b3526251b56802793f8b2b6bb76d08765cc4311f8e5dce1edf9416adf3e30c
