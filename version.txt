@@ -1,12 +1,11 @@
-numero 5
-nombre 11.0 beta 5
-etiqueta v11.0-beta5
-archivo mac 5812452d6d7d0597f5d840df5048d0490b2dd49250b5c66203d0d25ca375c1d0 141027857 Jarvis-mac.dmg
-archivo windows 085c534ffdc2273dc80a0599c37ba7420db0ba50bf54212148a87d120adbc5f4 133263830 Jarvis-windows.exe
-archivo linux-pc 3234109644a4364328fcda718a3a8798df3e3e23d1122a536eaf3d6b27f75177 139021250 Jarvis-linux-pc.deb
-archivo linux-arm d5fdcee2e567faaa1b383335b0757347ef3f05e12a786ee1676925dcbdb75bb1 140751064 Jarvis-linux-arm.deb
-nota Reparte mejor el cupo gratis de cada IA y te enseña cuánto queda.
-nota Encuentra más y mejor en internet, con un segundo buscador.
-nota Tiene siempre presentes tus alergias y enfermedades si se las cuentas.
-nota Puede entender tus recuerdos por lo que significan (se activa en Ajustes).
-firma 23d5819e8fdc320133cd76cbef1830062c1f033dc9481e89a773e37bacc56b1af4365f8e891fc1b92ea5b511f81fb3dd2414ab8909f7454a31bed5a56135220e
+numero 6
+nombre 11.0 beta 6
+etiqueta v11.0-beta6
+archivo mac e132b87d1edbe963824e5babcff485cfe932ee8811c25e158d6f24b636f5da3b 141040521 Jarvis-mac.dmg
+archivo windows 4613042c12b577e09c0bb61d23dea1b7e926438ce908da3e77a672278c2a6f7b 133276851 Jarvis-windows.exe
+archivo linux-pc 1db74a5980babbb2b380c91414d87a147b63d627fa83945ed7bda56e35e5065c 138991388 Jarvis-linux-pc.deb
+archivo linux-arm ef188198c2c9ac69fe2ee894751db0a20411535e74208485cdd35b73402fbd04 140861490 Jarvis-linux-arm.deb
+nota Comprueba cargos, fechas y cifras con sus fuentes antes de contestar.
+nota Cuando preguntas por alguien, busca siempre cómo está hoy.
+nota Oído propio en español para hablarle sin clave ni internet (Ajustes, «Oído»).
+firma 0ef0a49cdf561dd21e25fd3f97f4b2c0f76948cf972cdb1c6f868f9dbc1f8a92b33f14a5ceec1687cc1cd5ca5ecda0356cd7a5dba294ac1a9980a7bf417e3c0d

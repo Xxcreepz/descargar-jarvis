@@ -29,6 +29,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ================================================================
 Voz: modelo Supertonic 3 (Supertone Inc.) - OpenRAIL-M. Sus limites de uso valen tambien para quien usa Jarvis
+Oido en espanol (se descarga solo si lo activas): stt_es_fastconformer_hybrid_large_pc, de NVIDIA - CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Convertido a ONNX y reducido a 8 bits por el proyecto sherpa-onnx (k2-fsa)
 ================================================================
 
 BigScience Open RAIL-M License
