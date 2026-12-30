@@ -1,10 +1,12 @@
-numero 4
-nombre 11.0 beta 4
-etiqueta v11.0-beta4
-archivo mac f82a6322ded58b5c5606236d480c026065c50c685c4104c021d979507ad17e06 140993533 Jarvis-mac.dmg
-archivo windows 4b242a804960b6cd5eb37861a417102729a9052778b0a65388218f89083c1c1a 133231450 Jarvis-windows.exe
-archivo linux-pc 0a83c3bdb397552bc46a0e0d5fb5079d4e424a9d2ae5b510bebb037b0bdc5775 139009512 Jarvis-linux-pc.deb
-archivo linux-arm 5938572856031aa3cb5f806aff7879b3a680c0397c561726909c9283f1c61db1 140743538 Jarvis-linux-arm.deb
-nota Jarvis se actualiza solo: te avisa, pulsas un botón y listo.
-nota Pantalla nueva para crear la cuenta y entrar.
-firma c06d4d55587d6a0a4a369e817b55362c68998fff11ebfda654242207c592772cb2aaa1e76e241bae6c5f4c85e42e486dedfe5c6d4da779d8c72600d47946d10b
+numero 5
+nombre 11.0 beta 5
+etiqueta v11.0-beta5
+archivo mac 5812452d6d7d0597f5d840df5048d0490b2dd49250b5c66203d0d25ca375c1d0 141027857 Jarvis-mac.dmg
+archivo windows 085c534ffdc2273dc80a0599c37ba7420db0ba50bf54212148a87d120adbc5f4 133263830 Jarvis-windows.exe
+archivo linux-pc 3234109644a4364328fcda718a3a8798df3e3e23d1122a536eaf3d6b27f75177 139021250 Jarvis-linux-pc.deb
+archivo linux-arm d5fdcee2e567faaa1b383335b0757347ef3f05e12a786ee1676925dcbdb75bb1 140751064 Jarvis-linux-arm.deb
+nota Reparte mejor el cupo gratis de cada IA y te enseña cuánto queda.
+nota Encuentra más y mejor en internet, con un segundo buscador.
+nota Tiene siempre presentes tus alergias y enfermedades si se las cuentas.
+nota Puede entender tus recuerdos por lo que significan (se activa en Ajustes).
+firma 23d5819e8fdc320133cd76cbef1830062c1f033dc9481e89a773e37bacc56b1af4365f8e891fc1b92ea5b511f81fb3dd2414ab8909f7454a31bed5a56135220e
